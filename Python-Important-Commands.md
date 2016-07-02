@@ -1,0 +1,1 @@
+The webbrowser package has open function which is used to open URLs as mentioned.
